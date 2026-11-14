@@ -49,6 +49,7 @@ const features = [
   { name: 'Multi-sucursal y roles de staff', desc: 'Da acceso a tu equipo según lo que cada quien necesita hacer.' },
   { name: 'Comisiones por servicio', desc: 'Cada servicio puede pagar su propio % de comisión — un tinturado distinto a un corte, por ejemplo.' },
   { name: 'Perfil público de tu negocio', desc: 'Un link propio para que te encuentren y agenden contigo.' },
+  { name: 'Colores a tu medida', desc: 'Elige el color de texto, botones y fondo de tu página pública — que se vea como tu marca.' },
 ]
 
 const shots = [
