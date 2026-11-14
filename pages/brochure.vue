@@ -31,7 +31,7 @@ async function descargarPdf() {
           ignoreElements: (el: Element) => el.classList?.contains('no-print'),
         },
         jsPDF: { unit: 'mm', format: 'a4', orientation: 'portrait' },
-        pagebreak: { mode: ['css', 'legacy'] },
+        pagebreak: { mode: ['css'] },
       })
       .from(brochure.value)
       .save()
@@ -107,7 +107,7 @@ const steps = [
       </section>
 
       <!-- QUÉ INCLUYE -->
-      <section class="panel panel-yellow features avoid-break">
+      <section class="panel panel-yellow features page-start">
         <div class="inner">
           <p class="chevron-label chevron-label-ink">Qué incluye</p>
           <ul class="feature-list">
@@ -123,7 +123,7 @@ const steps = [
       </section>
 
       <!-- ASÍ SE VE -->
-      <section class="panel panel-ink screens">
+      <section class="panel panel-ink screens page-start">
         <div class="inner">
           <p class="chevron-label">Así se ve Clichín</p>
           <div class="shot-grid">
@@ -139,7 +139,7 @@ const steps = [
       </section>
 
       <!-- CÓMO FUNCIONA -->
-      <section class="panel panel-yellow how avoid-break">
+      <section class="panel panel-yellow how page-start">
         <div class="inner">
           <p class="chevron-label chevron-label-ink">Cómo funciona</p>
           <ol class="steps">
@@ -155,7 +155,7 @@ const steps = [
       </section>
 
       <!-- CTA -->
-      <section class="panel panel-ink cta avoid-break">
+      <section class="panel panel-ink cta page-start avoid-break">
         <div class="inner cta-inner">
           <p class="chevrons">›› ›</p>
           <h2 class="display cta-display">Empieza gratis hoy</h2>
@@ -210,7 +210,22 @@ const steps = [
 .btn-download:disabled { opacity: 0.6; cursor: wait; transform: none; }
 .btn-download svg { width: 15px; height: 15px; }
 
-.brochure { width: 100%; }
+/* Repetido (no solo heredado de .stage): html2pdf clona el <main ref="brochure">
+   por separado para generar el PDF, sin su ancestro real — si las variables solo
+   vivieran en .stage, el clon no las heredaría y los fondos/colores saldrían en
+   blanco. Con esto el elemento capturado se basta solo. */
+.brochure {
+  width: 100%;
+  --ink: #282828;
+  --ink-soft: #3A3A3A;
+  --paper: #FFFFFF;
+  --bg-light: #F7F7F7;
+  --muted-light: #C9C9C9;
+  --muted-dark: #6B6B6B;
+  --font-display: 'Anton', 'Oswald', sans-serif;
+  --font-label: 'Oswald', sans-serif;
+  --font-body: 'Work Sans', system-ui, sans-serif;
+}
 
 .panel { width: 100%; }
 .panel-ink { background: var(--ink); color: var(--paper); }
@@ -362,6 +377,15 @@ const steps = [
 .cta-login { margin: 20px 0 0; font-size: 0.9rem; color: var(--muted-light); }
 .cta-login a { color: var(--paper); font-weight: 600; text-decoration: underline; }
 .made-in { margin: 40px 0 0; font-family: var(--font-label); font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted-dark); }
+
+.avoid-break {
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+.page-start {
+  break-before: page;
+  page-break-before: always;
+}
 
 @media print {
   .no-print { display: none !important; }
