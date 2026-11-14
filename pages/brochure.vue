@@ -65,6 +65,7 @@ const shots = [
   { url: 'profile/payment-methods', img: 'payment-methods.png', alt: 'Métodos de pago configurables en Clichín', caption: 'Payphone, transferencia bancaria o efectivo — tú decides.' },
   { url: 'profile/electronic-sign', img: 'electronic-sign.png', alt: 'Configuración de firma electrónica en Clichín', caption: 'Sube tu firma del SRI una sola vez y factura autorizado siempre.' },
   { url: 'reportes', img: 'reportes.png', alt: 'Reportes de Formulario 104 y ATS en Clichín', caption: 'Formulario 104, ATS y tus comprobantes — listos para tu contador.' },
+  { url: 'profile/perfil-publico', img: 'perfil-publico-colores.png', alt: 'Selector de colores del perfil público en Clichín: texto, botones y fondo', caption: 'Elige el color de texto, botones y fondo — tu página pública se ve como tu marca, no como una plantilla genérica.' },
 ]
 
 const steps = [
