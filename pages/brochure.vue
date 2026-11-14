@@ -171,13 +171,12 @@ const steps = [
 
 <style scoped>
 .stage {
-  --yellow: #F7A823;
-  --yellow-deep: #E0940F;
-  --ink: #1E1B18;
-  --ink-soft: #2B2723;
+  --ink: #282828;
+  --ink-soft: #3A3A3A;
   --paper: #FFFFFF;
-  --muted-light: #C9C2B8;
-  --muted-dark: #6B6657;
+  --bg-light: #F7F7F7;
+  --muted-light: #C9C9C9;
+  --muted-dark: #6B6B6B;
   --font-display: 'Anton', 'Oswald', sans-serif;
   --font-label: 'Oswald', sans-serif;
   --font-body: 'Work Sans', system-ui, sans-serif;
@@ -197,7 +196,7 @@ const steps = [
   letter-spacing: 0.03em;
   text-transform: uppercase;
   background: var(--ink);
-  color: var(--yellow);
+  color: var(--paper);
   border: 2px solid var(--ink);
   padding: 12px 22px;
   cursor: pointer;
@@ -215,7 +214,7 @@ const steps = [
 
 .panel { width: 100%; }
 .panel-ink { background: var(--ink); color: var(--paper); }
-.panel-yellow { background: var(--yellow); color: var(--ink); }
+.panel-yellow { background: var(--bg-light); color: var(--ink); }
 
 .inner {
   max-width: 920px;
@@ -226,7 +225,7 @@ const steps = [
 
 .chevrons {
   font-family: var(--font-display);
-  color: var(--yellow);
+  color: var(--paper);
   font-size: 1.4rem;
   letter-spacing: 2px;
   margin: 0 0 18px;
@@ -240,15 +239,15 @@ const steps = [
   font-size: 0.85rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  background: var(--ink-soft);
-  color: var(--yellow);
+  background: var(--paper);
+  color: var(--ink);
   padding: 10px 24px 10px 18px;
   margin: 0 0 32px;
   clip-path: polygon(0 0, calc(100% - 16px) 0, 100% 50%, calc(100% - 16px) 100%, 0 100%);
 }
 .chevron-label-ink {
   background: var(--ink);
-  color: var(--yellow);
+  color: var(--paper);
 }
 
 /* HERO */
@@ -266,11 +265,12 @@ const steps = [
   font-family: var(--font-display);
   text-transform: uppercase;
   font-size: clamp(2.1rem, 6vw, 3.2rem);
-  line-height: 1.05;
+  line-height: 1.25;
   margin: 0 0 20px;
   text-wrap: balance;
 }
-.display-accent { color: var(--yellow); }
+.display-accent { color: var(--paper); text-decoration: underline; text-decoration-thickness: 4px; text-underline-offset: 3px; }
+.panel-yellow .display-accent { color: var(--ink); }
 
 .subhead {
   font-size: 1.02rem;
@@ -280,10 +280,10 @@ const steps = [
   margin: 0;
 }
 .panel-yellow .subhead,
-.panel-yellow .feature-desc { color: #3A3330; }
+.panel-yellow .feature-desc { color: var(--muted-dark); }
 
 .angle-frame {
-  border: 3px solid var(--yellow);
+  border: 3px solid var(--paper);
   padding: 6px;
   clip-path: polygon(0 0, 100% 0, 100% calc(100% - 36px), calc(100% - 36px) 100%, 0 100%);
 }
@@ -308,7 +308,7 @@ const steps = [
   flex-shrink: 0;
   width: 28px; height: 28px;
   background: var(--ink);
-  color: var(--yellow);
+  color: var(--paper);
   font-weight: 700;
   display: flex; align-items: center; justify-content: center;
   clip-path: polygon(0 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%);
@@ -325,12 +325,12 @@ const steps = [
   font-weight: 500;
   letter-spacing: 0.04em;
   color: var(--ink);
-  background: var(--yellow);
+  background: var(--paper);
   padding: 6px 14px;
   margin-bottom: -2px;
   clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 50%, calc(100% - 10px) 100%, 0 100%);
 }
-.shot-frame { border: 2px solid var(--yellow-deep); }
+.shot-frame { border: 2px solid var(--muted-dark); }
 .shot-frame img { display: block; width: 100%; height: auto; }
 .shot-caption { margin: 12px 0 0; font-size: 0.9rem; line-height: 1.55; color: var(--muted-light); max-width: 68ch; }
 
@@ -354,13 +354,13 @@ const steps = [
   letter-spacing: 0.04em;
   text-transform: uppercase;
   text-decoration: none;
-  background: var(--yellow);
+  background: var(--paper);
   color: var(--ink);
   padding: 16px 20px 16px 28px;
   clip-path: polygon(0 0, calc(100% - 20px) 0, 100% 50%, calc(100% - 20px) 100%, 0 100%);
 }
 .cta-login { margin: 20px 0 0; font-size: 0.9rem; color: var(--muted-light); }
-.cta-login a { color: var(--yellow); font-weight: 600; }
+.cta-login a { color: var(--paper); font-weight: 600; text-decoration: underline; }
 .made-in { margin: 40px 0 0; font-family: var(--font-label); font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted-dark); }
 
 @media print {
