@@ -1,7 +1,7 @@
 <script setup lang="ts">
 useSeoMeta({
-  title: 'Facturación electrónica y agendamiento para tu negocio',
-  description: 'Clichín es una plataforma para gestionar facturación electrónica SRI, contabilidad NIIF, inventario, agendamiento y pagos. Gratis siempre para contadores.',
+  title: 'Agendamiento de citas para spas, barberías, peluquerías y clínicas',
+  description: 'Clichín es el software de agendamiento de citas para spas, barberías, peluquerías, salones de manicure y profesionales de la salud: portal público para que tus clientes reserven solos, recordatorios automáticos, historia clínica con diagnósticos CIE-11 y receta, además de facturación electrónica SRI integrada.',
 })
 </script>
 
@@ -9,8 +9,8 @@ useSeoMeta({
   <section class="hero">
     <div class="container">
       <img src="/logo.png" alt="Clichín" class="hero-logo">
-      <h1>Facturación electrónica, inventario y agendamiento en un solo lugar</h1>
-      <p>Clichín conecta la facturación autorizada por el SRI con el inventario, el agendamiento de citas y el cobro de pagos de tu negocio.</p>
+      <h1>Agendamiento de citas para spas, barberías, peluquerías y consultorios de salud</h1>
+      <p>Tus clientes reservan solos desde un portal público, reciben confirmación y recordatorios por WhatsApp, y cada cita se factura sola. Si eres profesional de la salud, Clichín además lleva la historia clínica completa de cada paciente, con diagnósticos CIE-11 y receta — todo conectado con tu facturación electrónica SRI, inventario y cobros.</p>
     </div>
   </section>
 
@@ -18,6 +18,14 @@ useSeoMeta({
     <section class="section">
       <h2>Todo lo que necesita tu negocio</h2>
       <div class="grid">
+        <div class="card">
+          <h3>Agendamiento de citas</h3>
+          <p>Para spas, barberías, peluquerías, salones de manicure y consultorios: tus clientes agendan en línea desde tu portal público, reciben confirmación y recordatorios automáticos, y la cita se factura sola al confirmarse.</p>
+        </div>
+        <div class="card">
+          <h3>Agendamiento para profesionales de la salud</h3>
+          <p>Para médicos, odontólogos y psicólogos: historia clínica por paciente con antecedentes, signos vitales, diagnósticos codificados en CIE-11 y receta, con manejo reforzado de datos sensibles de salud.</p>
+        </div>
         <div class="card">
           <h3>Facturación electrónica SRI</h3>
           <p>Facturas, proformas, notas de crédito y débito, guías de remisión, retenciones y liquidaciones de compra, autorizadas directamente con el SRI.</p>
@@ -29,10 +37,6 @@ useSeoMeta({
         <div class="card">
           <h3>Inventario</h3>
           <p>Productos, bodegas, proveedores y movimientos de stock conectados directamente con lo que facturas.</p>
-        </div>
-        <div class="card">
-          <h3>Agendamiento de citas</h3>
-          <p>Tus clientes agendan en línea, reciben confirmación y recordatorios, y la cita se factura automáticamente al confirmarse.</p>
         </div>
         <div class="card">
           <h3>Cobros y pagos</h3>
