@@ -98,7 +98,8 @@ useSeoMeta({
           </ul>
         </div>
 
-        <div class="plan-card plan-dark">
+        <div class="plan-card plan-dark plan-popular">
+          <span class="plan-popular-tag">Más elegido</span>
           <span class="plan-badge">Negocio + Agenda</span>
           <h3 class="plan-name">Profesional</h3>
           <p class="plan-price">$9.99<span>/mes + impuestos</span></p>
@@ -126,6 +127,88 @@ useSeoMeta({
             <li>Manejo reforzado de datos sensibles de salud</li>
           </ul>
         </div>
+      </div>
+
+      <h3 class="compare-title">Comparar planes y funciones</h3>
+      <div class="compare-table-wrap">
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th scope="col">Funciones</th>
+              <th scope="col">Negocio</th>
+              <th scope="col" class="col-highlight">Profesional</th>
+              <th scope="col">Salud</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Facturación electrónica SRI</td>
+              <td>✓</td>
+              <td class="col-highlight">✓</td>
+              <td>✓</td>
+            </tr>
+            <tr>
+              <td>Contabilidad NIIF y estados financieros</td>
+              <td>✓</td>
+              <td class="col-highlight">✓</td>
+              <td>✓</td>
+            </tr>
+            <tr>
+              <td>Inventario</td>
+              <td>✓</td>
+              <td class="col-highlight">✓</td>
+              <td>✓</td>
+            </tr>
+            <tr>
+              <td>Reportes</td>
+              <td>✓</td>
+              <td class="col-highlight">✓</td>
+              <td>✓</td>
+            </tr>
+            <tr>
+              <td>Mensajes de WhatsApp/Telegram ilimitados</td>
+              <td>✓</td>
+              <td class="col-highlight">✓</td>
+              <td>✓</td>
+            </tr>
+            <tr>
+              <td>Portal público de agendamiento</td>
+              <td>—</td>
+              <td class="col-highlight">✓</td>
+              <td>✓</td>
+            </tr>
+            <tr>
+              <td>Confirmación y recordatorios automáticos</td>
+              <td>—</td>
+              <td class="col-highlight">✓</td>
+              <td>✓</td>
+            </tr>
+            <tr>
+              <td>Casos/expedientes, anticipos e hitos</td>
+              <td>—</td>
+              <td class="col-highlight">✓</td>
+              <td>✓</td>
+            </tr>
+            <tr>
+              <td>Equipo con roles (Staff) ilimitado</td>
+              <td>—</td>
+              <td class="col-highlight">✓</td>
+              <td>✓</td>
+            </tr>
+            <tr>
+              <td>Historia clínica: antecedentes, CIE-11 y receta</td>
+              <td>—</td>
+              <td class="col-highlight">—</td>
+              <td>✓</td>
+            </tr>
+            <tr>
+              <td>Manejo reforzado de datos de salud</td>
+              <td>—</td>
+              <td class="col-highlight">—</td>
+              <td>✓</td>
+            </tr>
+          </tbody>
+        </table>
       </div>
     </section>
 
@@ -170,6 +253,14 @@ useSeoMeta({
           <li><strong>Cada empresa queda independiente.</strong> Su propia facturación electrónica SRI, su propio inventario, su propia agenda y sus propios clientes — tú solo administras el acceso.</li>
           <li><strong>Acceso administrativo sin costo.</strong> El uso del panel para gestionar a tus clientes como contador no tiene cargo.</li>
         </ul>
+      </div>
+    </section>
+
+    <section class="section cta-banner">
+      <div class="container">
+        <h2>¿Listo para dejar de perseguir clientes por WhatsApp?</h2>
+        <p>Crea tu cuenta gratis y prueba el agendamiento, la facturación y los cobros en minutos.</p>
+        <a href="https://webapp.clichin.app" class="btn-cta">Crear cuenta gratis</a>
       </div>
     </section>
 
