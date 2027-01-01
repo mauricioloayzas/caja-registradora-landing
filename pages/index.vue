@@ -15,6 +15,38 @@ useSeoMeta({
   </section>
 
   <main class="container">
+    <section class="section feature-rows">
+      <div class="feature-row">
+        <div class="feature-text">
+          <h3 class="feature-title">Reservas solas, sin llamadas ni mensajes manuales</h3>
+          <p>Tu portal público de agendamiento: cualquier cliente reserva la hora que quiera, a cualquier hora, sin que tengas que contestar el teléfono.</p>
+        </div>
+        <div class="feature-image">
+          <img src="/brochure/agenda.png" alt="Portal público de agendamiento de Clichín" loading="lazy">
+        </div>
+      </div>
+
+      <div class="feature-row reverse">
+        <div class="feature-text">
+          <h3 class="feature-title">Confirmación y recordatorios automáticos</h3>
+          <p>Cada cita se confirma y se recuerda sola por WhatsApp o Telegram, para que bajen las inasistencias sin que tengas que escribirle a nadie.</p>
+        </div>
+        <div class="feature-image">
+          <img src="/brochure/whatsapp.png" alt="Recordatorio de cita de Clichín por WhatsApp" loading="lazy">
+        </div>
+      </div>
+
+      <div class="feature-row">
+        <div class="feature-text">
+          <h3 class="feature-title">Se factura sola, sin que muevas un dedo</h3>
+          <p>Al confirmarse la cita, Clichín emite la factura electrónica autorizada por el SRI automáticamente — no tienes que volver a digitarla.</p>
+        </div>
+        <div class="feature-image">
+          <img src="/brochure/facturas.png" alt="Factura electrónica automática de Clichín" loading="lazy">
+        </div>
+      </div>
+    </section>
+
     <section class="section">
       <h2>Todo lo que necesita tu negocio</h2>
       <div class="grid">

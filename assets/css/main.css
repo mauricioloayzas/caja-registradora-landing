@@ -124,6 +124,56 @@ h3 {
   background: var(--brand-bg);
 }
 
+.feature-rows {
+  padding-top: 3.5rem;
+}
+
+.feature-row {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+  padding: 2.25rem 0;
+}
+
+.feature-row + .feature-row {
+  border-top: 1px solid #eee;
+}
+
+.feature-row.reverse {
+  flex-direction: row-reverse;
+}
+
+.feature-row .feature-text,
+.feature-row .feature-image {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.feature-title {
+  font-size: 1.3rem;
+  margin: 0 0 0.6rem;
+}
+
+.feature-row p {
+  margin: 0;
+}
+
+.feature-row img {
+  width: 100%;
+  display: block;
+  border-radius: 12px;
+  border: 1px solid #e5e5e5;
+  box-shadow: 0 20px 40px -24px rgba(0, 0, 0, 0.25);
+}
+
+@media (max-width: 680px) {
+  .feature-row,
+  .feature-row.reverse {
+    flex-direction: column;
+    gap: 1.25rem;
+  }
+}
+
 .grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
